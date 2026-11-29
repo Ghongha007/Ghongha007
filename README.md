@@ -20,6 +20,8 @@ stalls, with hands-on labs, a case to solve, CTFs and live talks. **[Play it](ht
 
 ## Open tools and lists
 
+**[OSINT Globe](https://ghongha007.github.io/osint-globe/)**: pick a country on a spinning globe and get its checked list of public records and open-data sources. Countries without a list yet have a button to suggest one.
+
 Try [aitrace](https://huggingface.co/spaces/Ghongha007/aitrace), [Groundline](https://huggingface.co/spaces/Ghongha007/groundline), [id-decoder](https://huggingface.co/spaces/Ghongha007/id-decoder), [video-keyframes](https://huggingface.co/spaces/Ghongha007/video-keyframes), [aircraft-shortlist](https://huggingface.co/spaces/Ghongha007/aircraft-shortlist) and [photo-time-check](https://huggingface.co/spaces/Ghongha007/photo-time-check) in your browser, and browse the datasets, on [Hugging Face](https://huggingface.co/collections/Ghongha007/osint-tools-for-journalists-6b07f92c5a0de1314ad9726e).
 
 | Repo | What it is |
