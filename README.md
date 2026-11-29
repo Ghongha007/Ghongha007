@@ -2,6 +2,8 @@
   <img src="assets/header.svg" width="100%" alt="Dipti Yadav: OSINT journalist and investigator. Geolocation, satellite imagery, maritime and aviation tracking, sanctions evasion.">
 </p>
 
+<img align="right" src="assets/dot-cat.svg" width="190" alt="A cat drawn in gold dots, swishing its tail">
+
 I'm Dipti Yadav, an OSINT journalist. I track conflict, surveillance and information operations through open sources and satellite imagery, and I care about method as much as findings: the work should be documented so that a reader can follow the same trail and arrive at the same place.
 
 **Beats:** China and Xinjiang · defence and military logistics · maritime and shadow fleets · sanctions evasion · human rights · disinformation and influence operations · privacy and data protection
