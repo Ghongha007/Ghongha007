@@ -37,6 +37,7 @@ Try [aitrace](https://huggingface.co/spaces/Ghongha007/aitrace), [Groundline](ht
 | [iran-osint](https://github.com/Ghongha007/iran-osint) | 174 public records, sanctions lists and open-data sources for investigating stories about Iran, every link checked and dated |
 | [north-korea-osint](https://github.com/Ghongha007/north-korea-osint) | 173 sanctions, state-media, satellite and research sources for investigating stories about North Korea, every link checked and dated |
 | [japan-osint](https://github.com/Ghongha007/japan-osint) | 179 company, Diet, defence and research sources for investigating stories about Japan, every link checked and dated |
+| [pakistan-osint](https://github.com/Ghongha007/pakistan-osint) | 179 court, election, procurement and research sources for investigating stories about Pakistan, every link checked and dated |
 | [ai-for-osint](https://github.com/Ghongha007/ai-for-osint) | AI tools for investigators, with where each one runs and what is known about how it fails |
 | [chat2net](https://github.com/Ghongha007/chat2net) | Turn a Telegram, X, YouTube or CSV export into a Gephi network, from the command line |
 | [osint-skills](https://github.com/Ghongha007/osint-skills) | Agent skills for verification: geolocation, chronolocation, image checks, evidence archiving, claim attribution |
