@@ -68,11 +68,12 @@ Several also run in the browser on [Hugging Face](https://huggingface.co/collect
 - **I direct, the agent builds.** I work with Claude Code through research, building, an independent fact-check pass and testing on real cases. Every tool on this page was made this way.
 - **Every claim gets checked.** AI output goes through a claim-by-claim check against sources before anything is published. Allegations stay allegations.
 - **Models I train myself:** ship-spotter is an RT-DETR detector I fine-tuned on a public ship dataset and shrank to run in a browser tab.
+- **AI for threat intelligence:** testing whether an AI agent can write a trustworthy threat profile, checking each claim against official advisories, including when its sources contain planted counter-attribution reports (Apart Research × SL5 hackathon, 2026).
 - **Explainer videos:** code-built graphics and maps, AI voice narration with a pronunciation pass for non-English names, and a fact-check of every script before it is recorded, for the OSINT JOURNO series and Reels.
 - **Honest limits:** each tool says what it can't do. aitrace is metadata triage, not a deepfake detector, and no model guess is reported as proof.
 - **Ground rules:** no source material in cloud tools without weighing the risk, and no AI used to identify private individuals.
 
-**Key skills:** agentic AI workflows (Claude Code) · prompt engineering · human-in-the-loop verification · AI output fact-checking · fine-tuning an object-detection model (RT-DETR) · image-embedding search (SigLIP) · GPU training on Kaggle · ONNX export and quantisation · in-browser AI (ONNX Runtime Web, Pyodide) · MCP servers · agent skills · AI evaluation and failure testing · synthetic media and provenance checks (C2PA) · AI-assisted data analysis and visualisation · open datasets on Hugging Face · AI-assisted 3D game development (Three.js) · programmatic video (Remotion) · AI voice narration · generative AI images and video
+**Key skills:** agentic AI workflows (Claude Code) · prompt engineering · human-in-the-loop verification · AI output fact-checking · fine-tuning an object-detection model (RT-DETR) · image-embedding search (SigLIP) · GPU training on Kaggle · ONNX export and quantisation · in-browser AI (ONNX Runtime Web, Pyodide) · MCP servers · agent skills · AI evaluation and failure testing · AI threat-intelligence evaluation · synthetic media and provenance checks (C2PA) · AI-assisted data analysis and visualisation · open datasets on Hugging Face · AI-assisted 3D game development (Three.js) · programmatic video (Remotion) · AI voice narration · generative AI images and video
 
 ## About
 
