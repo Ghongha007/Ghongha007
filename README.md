@@ -24,7 +24,7 @@ stalls, with hands-on labs, a case to solve, CTFs and live talks. **[Play it](ht
 
 **[OSINT Globe](https://ghongha007.github.io/osint-globe/)**: pick a country on a spinning globe and get its checked list of public records and open-data sources. Countries without a list yet have a button to suggest one.
 
-Try [aitrace](https://huggingface.co/spaces/Ghongha007/aitrace), [Groundline](https://huggingface.co/spaces/Ghongha007/groundline), [id-decoder](https://huggingface.co/spaces/Ghongha007/id-decoder), [video-keyframes](https://huggingface.co/spaces/Ghongha007/video-keyframes), [aircraft-shortlist](https://huggingface.co/spaces/Ghongha007/aircraft-shortlist) and [photo-time-check](https://huggingface.co/spaces/Ghongha007/photo-time-check) in your browser, and browse the datasets, on [Hugging Face](https://huggingface.co/collections/Ghongha007/osint-tools-for-journalists-6b07f92c5a0de1314ad9726e).
+Try [aitrace](https://huggingface.co/spaces/Ghongha007/aitrace), [Groundline](https://huggingface.co/spaces/Ghongha007/groundline), [id-decoder](https://huggingface.co/spaces/Ghongha007/id-decoder), [video-keyframes](https://huggingface.co/spaces/Ghongha007/video-keyframes), [aircraft-shortlist](https://huggingface.co/spaces/Ghongha007/aircraft-shortlist), [photo-time-check](https://huggingface.co/spaces/Ghongha007/photo-time-check) and [ship-spotter](https://huggingface.co/spaces/Ghongha007/ship-spotter) in your browser, and browse the datasets, on [Hugging Face](https://huggingface.co/collections/Ghongha007/osint-tools-for-journalists-6b07f92c5a0de1314ad9726e).
 
 | Repo | What it is |
 |---|---|
@@ -47,6 +47,7 @@ Try [aitrace](https://huggingface.co/spaces/Ghongha007/aitrace), [Groundline](ht
 | [video-keyframes](https://github.com/Ghongha007/video-keyframes) | Pull the sharpest frame from each scene of a video, with timestamps, ready for reverse image search |
 | [aircraft-shortlist](https://github.com/Ghongha007/aircraft-shortlist) | Shortlist the military aircraft types a photo most resembles, out of 59, with credited reference photos and recognition notes to check |
 | [photo-time-check](https://github.com/Ghongha007/photo-time-check) | Test when a photo could have been taken: its metadata against what its shadows say about the sun |
+| [ship-spotter](https://github.com/Ghongha007/ship-spotter) | Find the ships in a high-resolution satellite image, each with a shortlist of likely types (50 classes) to check; RT-DETR fine-tuned on ShipRSImageNet, runs in the browser |
 | [osint-visuals](https://github.com/Ghongha007/osint-visuals) | Agent skills for evidence graphics: animated ship and flight tracks that flag signal gaps, shadow diagrams that test a claimed time, 3D scene dioramas, locator maps, satellite before/after sliders, scroll stories and relationship networks where every link opens the records behind it |
 | [aitrace](https://github.com/Ghongha007/aitrace) | Check an image or video for traces of AI generation: Content Credentials (C2PA), generator settings and declared source type |
 | [india-takedowns-2026](https://github.com/Ghongha007/india-takedowns-2026) | Dataset of publicly reported takedowns of political posts in India in 2026, each linked to its source |
