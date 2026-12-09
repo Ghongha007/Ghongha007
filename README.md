@@ -13,38 +13,38 @@ Most of them are built with AI coding agents under my direction. I decide what g
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://gelert.osintjourno.com"><img src="assets/work/gelert.jpg" width="100%" alt="The Gelert home page: a white hound inside a ring of gold knotwork beside the words Check before you conclude, above a grid of verification tools"></a>
+<br><b>Gelert</b><br>
+Every tool here on one page. Drop a file once and ask several questions, paste any code or address, and keep a case file of each check with its hash. Twelve tools in your browser, and a pack that gives the same checks to an AI agent.<br>
+<a href="https://gelert.osintjourno.com">Open it</a> · <a href="https://github.com/OSINT-JOURNO/gelert">Code</a> · <a href="https://github.com/OSINT-JOURNO/gelert/tree/main/agent#readme">Agent pack</a>
+</td>
+<td width="50%" valign="top">
 <a href="https://huggingface.co/spaces/Ghongha007/ship-spotter"><img src="assets/work/ship-spotter.jpg" width="100%" alt="ship-spotter boxes around warships and tugs at Naval Station Norfolk in a public-domain aerial image"></a>
 <br><b>ship-spotter</b><br>
 Finds the ships in a high-resolution satellite image and suggests likely types (out of 50) to check. A detection model I fine-tuned, running in your browser. It gives types, not named ships.<br>
 <a href="https://huggingface.co/spaces/Ghongha007/ship-spotter">Try it</a> · <a href="https://github.com/Ghongha007/ship-spotter">Code</a> · <a href="https://huggingface.co/Ghongha007/ship-spotter-rtdetr">Model</a>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://expo.osintjourno.com"><img src="assets/work/osint-expo.jpg" width="100%" alt="The OSINT Expo entrance gate at night, with the host"></a>
 <br><b>OSINT Expo</b><br>
 A free 3D OSINT game: walk around an expo in your browser and learn open-source investigation at ten stalls, with labs, a case to solve, CTFs and talks.<br>
 <a href="https://expo.osintjourno.com">Play it</a> · <a href="https://github.com/OSINT-JOURNO/osint-expo">What's inside</a>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://ghongha007.github.io/osint-globe/"><img src="assets/work/osint-globe.jpg" width="100%" alt="The OSINT Globe with the ten countries that have source lists highlighted in teal"></a>
 <br><b>OSINT Globe</b><br>
 Pick a country on a globe and get its checked list of public records and open-data sources: 10 countries and 1,757 sources so far, every link checked and dated.<br>
 <a href="https://ghongha007.github.io/osint-globe/">Open it</a> · <a href="https://github.com/Ghongha007/osint-globe">Code</a>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://huggingface.co/spaces/Ghongha007/aircraft-shortlist"><img src="assets/work/aircraft-shortlist.jpg" width="100%" alt="A grid of reference photos of military aircraft types, from the F-16 to the Su-25"></a>
 <br><b>aircraft-shortlist</b><br>
 Upload a photo of a military aircraft and get the types it most resembles, out of 59, with credited reference photos and recognition notes to check against.<br>
 <a href="https://huggingface.co/spaces/Ghongha007/aircraft-shortlist">Try it</a> · <a href="https://github.com/Ghongha007/aircraft-shortlist">Code</a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://huggingface.co/spaces/Ghongha007/photo-time-check"><img src="assets/work/photo-time-check.jpg" width="100%" alt="photo-time-check charts showing that a claimed time does not fit a measured shadow"></a>
-<br><b>photo-time-check</b><br>
-When could this photo have been taken? Tests a claimed time against the photo's metadata and against where its shadows say the sun was.<br>
-<a href="https://huggingface.co/spaces/Ghongha007/photo-time-check">Try it</a> · <a href="https://github.com/Ghongha007/photo-time-check">Code</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Ghongha007/osint-visuals"><img src="assets/work/osint-visuals.jpg" width="100%" alt="An animated vessel-track map flagging a 31-hour signal gap and two tankers side by side (invented demo data)"></a>
@@ -57,7 +57,7 @@ Agent skills that turn evidence into graphics: ship and flight tracks that flag 
 
 ## More tools
 
-**Verification:** [groundline](https://github.com/Ghongha007/groundline) checks a draft or AI summary against its sources · [aitrace](https://github.com/Ghongha007/aitrace) reads AI-generation traces and Content Credentials · [id-decoder](https://github.com/Ghongha007/id-decoder) decodes ship and aircraft identifiers · [video-keyframes](https://github.com/Ghongha007/video-keyframes) pulls frames for reverse image search · [verify-mcp](https://github.com/Ghongha007/verify-mcp) · [osint-skills](https://github.com/Ghongha007/osint-skills)
+**Verification:** [groundline](https://github.com/Ghongha007/groundline) checks a draft or AI summary against its sources · [aitrace](https://github.com/Ghongha007/aitrace) reads AI-generation traces and Content Credentials · [id-decoder](https://github.com/Ghongha007/id-decoder) decodes ship and aircraft identifiers · [video-keyframes](https://github.com/Ghongha007/video-keyframes) pulls frames for reverse image search · [verify-mcp](https://github.com/Ghongha007/verify-mcp) · [osint-skills](https://github.com/Ghongha007/osint-skills) · [photo-time-check](https://github.com/Ghongha007/photo-time-check) tests a claimed time against a photo's shadows
 
 **Data:** [china-state-vessels](https://github.com/OSINT-JOURNO/china-state-vessels) · [india-takedowns-2026](https://github.com/Ghongha007/india-takedowns-2026) · [chat2net](https://github.com/Ghongha007/chat2net) · [ai-for-osint](https://github.com/Ghongha007/ai-for-osint)
 
