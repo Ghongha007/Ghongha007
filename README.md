@@ -15,7 +15,7 @@ Most of them are built with AI coding agents under my direction. I decide what g
 <td width="50%" valign="top">
 <a href="https://gelert.osintjourno.com"><img src="assets/work/gelert.jpg" width="100%" alt="The Gelert home page: a white hound inside a ring of gold knotwork beside the words Check before you conclude, above a grid of verification tools"></a>
 <br><b>Gelert</b><br>
-Every tool here on one page. Drop a file once and ask several questions, paste any code or address, and keep a case file of each check with its hash. Twelve tools in your browser, and a pack that gives the same checks to an AI agent.<br>
+Every tool here on one page. Drop a file once and ask several questions, paste any code or address, and keep a case file of each check with its hash. Thirteen tools in your browser, including a network map where every link carries its source, and a pack that gives the same checks to an AI agent.<br>
 <a href="https://gelert.osintjourno.com">Open it</a> · <a href="https://github.com/OSINT-JOURNO/gelert">Code</a> · <a href="https://github.com/OSINT-JOURNO/gelert/tree/main/agent#readme">Agent pack</a>
 </td>
 <td width="50%" valign="top">
