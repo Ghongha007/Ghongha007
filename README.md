@@ -61,10 +61,10 @@ Compares a before and an after satellite image of the same place and colours eac
 <a href="https://huggingface.co/spaces/Ghongha007/damage-spotter">Try it</a> · <a href="https://github.com/Ghongha007/damage-spotter">Code</a> · <a href="https://huggingface.co/Ghongha007/damage-spotter-siamunet">Model</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://gelert.osintjourno.com/#/t/peak-finder"><img src="assets/work/peak-finder.jpg" width="100%" alt="peak-finder on a photo of the Matterhorn from Gornergrat: the skyline drawn from elevation data lined up on the photo, with named peaks labelled by height, distance and bearing"></a>
+<a href="https://huggingface.co/spaces/Ghongha007/peak-finder"><img src="assets/work/peak-finder.jpg" width="100%" alt="peak-finder on a photo of the Matterhorn from Gornergrat: the skyline drawn from elevation data lined up on the photo, with named peaks labelled by height, distance and bearing"></a>
 <br><b>peak-finder</b><br>
 Which mountains are in this photo? Pick where it was taken, line up the skyline drawn from elevation data (or let it auto-align), and every named peak in view is labelled with its height, distance and bearing. The photo stays in your browser.<br>
-<a href="https://gelert.osintjourno.com/#/t/peak-finder">Try it</a> · <a href="https://github.com/Ghongha007/peak-finder">Code</a>
+<a href="https://huggingface.co/spaces/Ghongha007/peak-finder">Try it</a> · <a href="https://github.com/Ghongha007/peak-finder">Code</a> · <a href="https://gelert.osintjourno.com/#/t/peak-finder">In Gelert</a>
 </td>
 </tr>
 </table>
