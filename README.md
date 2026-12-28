@@ -15,7 +15,7 @@ Most of them are built with AI coding agents under my direction. I decide what g
 <td width="50%" valign="top">
 <a href="https://gelert.osintjourno.com"><img src="assets/work/gelert.jpg" width="100%" alt="The Gelert home page: a white hound inside a ring of gold knotwork beside the words Check before you conclude, above a grid of verification tools"></a>
 <br><b>Gelert</b><br>
-Every tool here on one page. Drop a file once and ask several questions, paste any code or address, and keep a case file of each check with its hash. Sixteen tools in your browser, including a network map where every link carries its source, and a pack that gives the same checks to an AI agent.<br>
+Every tool here on one page. Drop a file once and ask several questions, paste any code or address, and keep a case file of each check with its hash. Seventeen tools in your browser, including a network map where every link carries its source, and a pack that gives the same checks to an AI agent.<br>
 <a href="https://gelert.osintjourno.com">Open it</a> · <a href="https://github.com/OSINT-JOURNO/gelert">Code</a> · <a href="https://github.com/OSINT-JOURNO/gelert/tree/main/agent#readme">Agent pack</a>
 </td>
 <td width="50%" valign="top">
@@ -71,7 +71,7 @@ Which mountains are in this photo? Pick where it was taken, line up the skyline 
 
 ## More tools
 
-**Verification:** [groundline](https://github.com/Ghongha007/groundline) checks a draft or AI summary against its sources · [aitrace](https://github.com/Ghongha007/aitrace) reads AI-generation traces and Content Credentials · [id-decoder](https://github.com/Ghongha007/id-decoder) decodes ship and aircraft identifiers · [video-keyframes](https://github.com/Ghongha007/video-keyframes) pulls frames for reverse image search · [verify-mcp](https://github.com/Ghongha007/verify-mcp) · [osint-skills](https://github.com/Ghongha007/osint-skills) · [photo-time-check](https://github.com/Ghongha007/photo-time-check) tests a claimed time against a photo's shadows
+**Verification:** [groundline](https://github.com/Ghongha007/groundline) checks a draft or AI summary against its sources · [aitrace](https://github.com/Ghongha007/aitrace) reads AI-generation traces and Content Credentials · [id-decoder](https://github.com/Ghongha007/id-decoder) decodes ship and aircraft identifiers · [video-keyframes](https://github.com/Ghongha007/video-keyframes) pulls frames for reverse image search · [verify-mcp](https://github.com/Ghongha007/verify-mcp) · [osint-skills](https://github.com/Ghongha007/osint-skills) · [photo-time-check](https://github.com/Ghongha007/photo-time-check) tests a claimed time against a photo's shadows · [map-search](https://github.com/Ghongha007/map-search) finds hospitals, schools, bridges and other mapped places near any point, without writing an Overpass query
 
 **Data:** [china-state-vessels](https://github.com/OSINT-JOURNO/china-state-vessels) · [india-takedowns-2026](https://github.com/Ghongha007/india-takedowns-2026) · [chat2net](https://github.com/Ghongha007/chat2net) · [ai-for-osint](https://github.com/Ghongha007/ai-for-osint)
 
