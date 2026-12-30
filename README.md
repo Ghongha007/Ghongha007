@@ -33,10 +33,10 @@ A free 3D OSINT game: walk around an expo in your browser and learn open-source 
 <a href="https://expo.osintjourno.com">Play it</a> · <a href="https://github.com/OSINT-JOURNO/osint-expo">What's inside</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://ghongha007.github.io/osint-globe/"><img src="assets/work/osint-globe.jpg" width="100%" alt="The OSINT Globe with the ten countries that have source lists highlighted in teal"></a>
-<br><b>OSINT Globe</b><br>
-Pick a country on a globe and get its checked list of public records and open-data sources: 10 countries and 1,757 sources so far, every link checked and dated.<br>
-<a href="https://ghongha007.github.io/osint-globe/">Open it</a> · <a href="https://github.com/Ghongha007/osint-globe">Code</a>
+<a href="https://himalayan-town.pages.dev"><img src="assets/work/himalayan-town.jpg" width="100%" alt="The main square of McLeod Ganj in the game during Losar: prayer flags overhead, a stupa, shops and a woman in a striped Tibetan apron"></a>
+<br><b>McLeod Ganj, on foot</b><br>
+A free 3D walk through the Himalayan town in your browser, with day and night, rain and snow, Losar and cham dances at the monastery, and Tibetan words to learn at sixteen places.<br>
+<a href="https://himalayan-town.pages.dev">Walk it</a>
 </td>
 </tr>
 <tr>
